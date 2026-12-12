@@ -1,0 +1,3722 @@
+[
+ {
+  "path": "/home/toxic/pens/--help",
+  "kind": "pen",
+  "pen": "--help",
+  "name": "--help",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/_archive",
+  "kind": "pen",
+  "pen": "_archive",
+  "name": "_archive",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/_scratch",
+  "kind": "pen",
+  "pen": "_scratch",
+  "name": "_scratch",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/agentic-moment",
+  "kind": "pen",
+  "pen": "agentic-moment",
+  "name": "agentic-moment",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/agentic-moment/product/argos",
+  "kind": "product",
+  "pen": "agentic-moment",
+  "name": "argos",
+  "action": "push-failed",
+  "detail": "remote: error: Trace: f9c84d7016c05b8d422052df8527731f2835906eced9d18fd8b9c9df53ad0277        \nremote: error: See https://gh.io/lfs for more information.        \nremote: error: File bin/argos.old is 136.90 MB; this exceeds GitHub's file size limit of 100.00 MB        \nremote: error: File data/harves"
+ },
+ {
+  "path": "/home/toxic/pens/agentic-moment/product/audit",
+  "kind": "product",
+  "pen": "agentic-moment",
+  "name": "audit",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/agentic-moment/product/log-helper",
+  "kind": "product",
+  "pen": "agentic-moment",
+  "name": "log-helper",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/agentic-moment"
+ },
+ {
+  "path": "/home/toxic/pens/agentic-moment/product/site",
+  "kind": "product",
+  "pen": "agentic-moment",
+  "name": "site",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/agentic-moment"
+ },
+ {
+  "path": "/home/toxic/pens/archive",
+  "kind": "pen",
+  "pen": "archive",
+  "name": "archive",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/archive-chalcopyrite-20261209",
+  "kind": "pen",
+  "pen": "archive-chalcopyrite-20261209",
+  "name": "archive-chalcopyrite-20261209",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/army",
+  "kind": "pen",
+  "pen": "army",
+  "name": "army",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/army/pull/new/main        \nremote: \nTo https://github.com/toxicwind/army.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/army/product/arena",
+  "kind": "product",
+  "pen": "army",
+  "name": "arena",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/arena/pull/new/main        \nremote: \nTo https://github.com/toxicwind/arena.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/army/product/gorilla",
+  "kind": "product",
+  "pen": "army",
+  "name": "gorilla",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/gorilla.git\n   97eacec..8e91ea1  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/army/product/simian",
+  "kind": "product",
+  "pen": "army",
+  "name": "simian",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/simian.git\n   c227757..fd164e8  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/barn",
+  "kind": "pen",
+  "pen": "barn",
+  "name": "barn",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/barn.git\n ! [rejected]          HEAD -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/toxicwind/barn.git'\nhint: Updates were rejected because a pushed branch tip is behind its remote\nhint: counterpart. If you want to integrate the remo"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/.ffs",
+  "kind": "product",
+  "pen": "barn",
+  "name": ".ffs",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/_docs",
+  "kind": "product",
+  "pen": "barn",
+  "name": "_docs",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/agentic-toolkit",
+  "kind": "product",
+  "pen": "barn",
+  "name": "agentic-toolkit",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/apk-autopsy",
+  "kind": "product",
+  "pen": "barn",
+  "name": "apk-autopsy",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/archguard",
+  "kind": "product",
+  "pen": "barn",
+  "name": "archguard",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/archguard.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/archguard.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by ano"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/bin",
+  "kind": "product",
+  "pen": "barn",
+  "name": "bin",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/bun-control-mcp",
+  "kind": "product",
+  "pen": "barn",
+  "name": "bun-control-mcp",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/chute",
+  "kind": "product",
+  "pen": "barn",
+  "name": "chute",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/chute.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/chute.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another rep"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/docs",
+  "kind": "product",
+  "pen": "barn",
+  "name": "docs",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/fanout",
+  "kind": "product",
+  "pen": "barn",
+  "name": "fanout",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/fanout.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/fanout.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another r"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/flatbread",
+  "kind": "product",
+  "pen": "barn",
+  "name": "flatbread",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/freeinference-coordinator",
+  "kind": "product",
+  "pen": "barn",
+  "name": "freeinference-coordinator",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/gatehouse",
+  "kind": "product",
+  "pen": "barn",
+  "name": "gatehouse",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/gem-dredge",
+  "kind": "product",
+  "pen": "barn",
+  "name": "gem-dredge",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/gem-dredge.git\n   255f83e..5ba9d6c  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/gemini-mcp",
+  "kind": "product",
+  "pen": "barn",
+  "name": "gemini-mcp",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/gitleaks",
+  "kind": "product",
+  "pen": "barn",
+  "name": "gitleaks",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/hindsight",
+  "kind": "product",
+  "pen": "barn",
+  "name": "hindsight",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/infra",
+  "kind": "product",
+  "pen": "barn",
+  "name": "infra",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/latency-fallback",
+  "kind": "product",
+  "pen": "barn",
+  "name": "latency-fallback",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/lookout",
+  "kind": "product",
+  "pen": "barn",
+  "name": "lookout",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/loom",
+  "kind": "product",
+  "pen": "barn",
+  "name": "loom",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/loom.git\n ! [rejected]            HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/loom.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another r"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/model-stats",
+  "kind": "product",
+  "pen": "barn",
+  "name": "model-stats",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/packages",
+  "kind": "product",
+  "pen": "barn",
+  "name": "packages",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/pearlctl",
+  "kind": "product",
+  "pen": "barn",
+  "name": "pearlctl",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/pens",
+  "kind": "product",
+  "pen": "barn",
+  "name": "pens",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/pens-index",
+  "kind": "product",
+  "pen": "barn",
+  "name": "pens-index",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/pens-index.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/pens-index.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by a"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/pens-mesh",
+  "kind": "product",
+  "pen": "barn",
+  "name": "pens-mesh",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/pens-ops",
+  "kind": "product",
+  "pen": "barn",
+  "name": "pens-ops",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/pens-tailscale",
+  "kind": "product",
+  "pen": "barn",
+  "name": "pens-tailscale",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/phone-ocr-sweep",
+  "kind": "product",
+  "pen": "barn",
+  "name": "phone-ocr-sweep",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/phone-ocr-sweep.git\n   c71214a..f2176d5  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/phone-sentinel",
+  "kind": "product",
+  "pen": "barn",
+  "name": "phone-sentinel",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/phone-sentinel.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/phone-sentinel.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually cau"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/plan-mcp",
+  "kind": "product",
+  "pen": "barn",
+  "name": "plan-mcp",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/polyglot-bun-audit",
+  "kind": "product",
+  "pen": "barn",
+  "name": "polyglot-bun-audit",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/proxy-rotator",
+  "kind": "product",
+  "pen": "barn",
+  "name": "proxy-rotator",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/rosec",
+  "kind": "product",
+  "pen": "barn",
+  "name": "rosec",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/scripts",
+  "kind": "product",
+  "pen": "barn",
+  "name": "scripts",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/switchboard",
+  "kind": "product",
+  "pen": "barn",
+  "name": "switchboard",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/switchboard.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/switchboard.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/test",
+  "kind": "product",
+  "pen": "barn",
+  "name": "test",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/tests",
+  "kind": "product",
+  "pen": "barn",
+  "name": "tests",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/thresher",
+  "kind": "product",
+  "pen": "barn",
+  "name": "thresher",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'thresher-auto-session' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/thresher/pull/new/thresher-auto-session        \nremote: \nTo https://github.com/toxicwind/thresher.git\n * [new branch]          HEAD -> thresher-auto-session"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/weave",
+  "kind": "product",
+  "pen": "barn",
+  "name": "weave",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/weave-sub",
+  "kind": "product",
+  "pen": "barn",
+  "name": "weave-sub",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/barn"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/wip-to-product",
+  "kind": "product",
+  "pen": "barn",
+  "name": "wip-to-product",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/barn/product/zed-android-port",
+  "kind": "product",
+  "pen": "barn",
+  "name": "zed-android-port",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/bench",
+  "kind": "pen",
+  "pen": "bench",
+  "name": "bench",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/bench/pull/new/main        \nremote: \nTo https://github.com/toxicwind/bench.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/bench/product/code-racer",
+  "kind": "product",
+  "pen": "bench",
+  "name": "code-racer",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/code-racer.git\n   97a4c2e..55d696f  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/bench/product/spinel",
+  "kind": "product",
+  "pen": "bench",
+  "name": "spinel",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/bench"
+ },
+ {
+  "path": "/home/toxic/pens/bin",
+  "kind": "pen",
+  "pen": "bin",
+  "name": "bin",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/codeflux",
+  "kind": "pen",
+  "pen": "codeflux",
+  "name": "codeflux",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/codeflux/pull/new/main        \nremote: \nTo https://github.com/toxicwind/codeflux.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/complaints",
+  "kind": "pen",
+  "pen": "complaints",
+  "name": "complaints",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/config",
+  "kind": "pen",
+  "pen": "config",
+  "name": "config",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/control-plane",
+  "kind": "pen",
+  "pen": "control-plane",
+  "name": "control-plane",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/_scratch",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "_scratch",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/ai-merge-resolve",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "ai-merge-resolve",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/ai-merge-resolve/pull/new/main        \nremote: \nTo https://github.com/toxicwind/ai-merge-resolve.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/ast-grep-mcps",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "ast-grep-mcps",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/ast-grep-rules",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "ast-grep-rules",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/ast-grep-rules/pull/new/main        \nremote: \nTo https://github.com/toxicwind/ast-grep-rules.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/awesome-free-ai-coding",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "awesome-free-ai-coding",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/bun",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "bun",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/oven-sh/bun.git"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/census",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "census",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/claude-night-market",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "claude-night-market",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/athola/claude-night-market.git"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/codebase-memory",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "codebase-memory",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/codebase-memory.git\n   584d2ec..57899bc  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/computer-use-linux",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "computer-use-linux",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/control-dash",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "control-dash",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/corral",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "corral",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/cron-trust",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "cron-trust",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/cron-trust.git\n   09fef76..0468189  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/dashboard",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "dashboard",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/dashboard.git\n   dcd53d1..9a4352c  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/disparate-latent-experiment",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "disparate-latent-experiment",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/disparate-latent-experiment.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/disparate-latent-experiment.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have lo"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/drover",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "drover",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/drover.git\n   85bc795..c824898  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/examples",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "examples",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/examples.git\n   ad14b87..9f5c35d  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/extensions",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "extensions",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/extensions.git\n   9722274..ffc4520  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/facts",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "facts",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/feedlot-mcp",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "feedlot-mcp",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/ffs-diff",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "ffs-diff",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/fleet",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "fleet",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/fleet.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/fleet.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another rep"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/fleet-ops",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "fleet-ops",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/forge",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "forge",
+  "action": "pushed-head",
+  "detail": "remote: warning: See https://gh.io/lfs for more information.        \nremote: warning: File router/herd/herd.20260930-052800 is 55.36 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        \nremote: warning: File flicker/bin/flicker-server is 65.87 MB; this is larger than Gi"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/forge-mcp",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "forge-mcp",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/forge-mcp.git\n   4e22ffb..a9910ec  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/freebuffet",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "freebuffet",
+  "action": "push-failed",
+  "detail": "remote: error: Trace: 5da1c3928a93e8ad5f2b048a20f6a3ccf7b6758b913479405a3bfaa38b2eb864        \nremote: error: See https://gh.io/lfs for more information.        \nremote: error: File website/node_modules/@next/swc-linux-x64-gnu/next-swc.linux-x64-gnu.node is 135.83 MB; this exceeds GitHub's file size"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/gavel",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "gavel",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/gayxxx-pens",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "gayxxx-pens",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/gayxxx-estate.git\n   dfc5463..c6e29ae  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/ghq",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "ghq",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/gi-all",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "gi-all",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/qafaraz/gi-all"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/github-search",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "github-search",
+  "action": "push-failed",
+  "detail": "remote: warning: File apps/frontend/.next-clean/dev/cache/turbopack/ea1df5f2/00002609.sst is 84.98 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        \nremote: warning: File apps/frontend/.next-clean/dev/cache/turbopack/ea1df5f2/00002610.sst is 88.27 MB; this is larger "
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/grimoire",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "grimoire",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/harness",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "harness",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/hatch",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "hatch",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/herdproof-bun",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "herdproof-bun",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/herdproof-bun.git\n   23a1716..4606cd9  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/hf-model-sync",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "hf-model-sync",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/hf-model-sync.git\n   a5fc813..7fdcb3f  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/keep",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "keep",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/keep.git\n   f239b48..132c2aa  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/keeper",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "keeper",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/kimi-auto",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "kimi-auto",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/kimi-auto/pull/new/main        \nremote: \nTo https://github.com/toxicwind/kimi-auto.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/kimi-claw",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "kimi-claw",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/kitty-mcp-server",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "kitty-mcp-server",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/kvm-bun",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "kvm-bun",
+  "action": "blocked-secret-scan",
+  "detail": "trufflehog findings: {\"level\":\"info-0\",\"ts\":\"2026-12-11T19:07:59-07:00\",\"logger\":\"trufflehog\",\"msg\":\"running source\",\"source_name\":\"trufflehog - filesystem\",\"source_type\":\"SOURCE_TYPE_FILESYSTEM\",\"source_id\":1,\"job_id\":1,\"source_manager_worker_id\":\"DgV5P\",\"with_units\":true}\n{\"level\":\"info-0\",\"ts\":\"2026-12-11T19:07:59-07:00\",\"logger\":\"trufflehog\",\"msg\":\"finished scanning\",\"chunks\":48,\"bytes\":52632,\"verified_secrets\":0,\"unverified_secrets\":0,\"scan_duration\":\"13.481817ms\",\"trufflehog_version\":\"3.100.1\",\"verification_ca"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/lad",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "lad",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/Shelpuk-AI-Technology-Consulting/lad_mcp_server"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/lapidary",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "lapidary",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/lapidary.git\n   da897c9..2c8a1f9  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/leakfix-src",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "leakfix-src",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/leakfix-src.git\n   4b3464c..ea9ba74  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/lg-fleet",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "lg-fleet",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/lib",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "lib",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/lib.git\n   f642411..b69453f  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/marquee",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "marquee",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/matter-server",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "matter-server",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/maw",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "maw",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/mcp-background-job",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "mcp-background-job",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/mcp-proxy-ts",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "mcp-proxy-ts",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/metaaivm",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "metaaivm",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/metaaivm.git\n   1135ab1..251a7d6  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/mise",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "mise",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/jdx/mise.git"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/mise-mcp-server",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "mise-mcp-server",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/RyosukeDTomita/mise-mcp-server"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/mission-control",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "mission-control",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/mission-control.git\n   acaca94..180b54b  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/model-max",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "model-max",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/model-max.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/monad-forge",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "monad-forge",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/monad-forge.git\n   29cbc2f..3adc8be  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/monotau",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "monotau",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/mr-boxington-cache",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "mr-boxington-cache",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/naming-audit",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "naming-audit",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/naming-audit.git\n   ef3cb38..810278f  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/netops",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "netops",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/null-g-proxy",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "null-g-proxy",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/null-g-proxy.git\n   e8f381d..95ed4e9  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/omp-test-runner-watchdog-OzX7V0",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "omp-test-runner-watchdog-OzX7V0",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/omp-test-runner-watchdog-OzX7V0.git\n   06d0da9..16cec9e  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/openbox",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "openbox",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/ops",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "ops",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/ops.git\n   d998c95..1250efe  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/organized-lattice-v3",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "organized-lattice-v3",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/osprey",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "osprey",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/outlier-toolkit",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "outlier-toolkit",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/pdfshield",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "pdfshield",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/purvalsingh/pdfshield.git"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/pens-dispersal-monolith",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "pens-dispersal-monolith",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/estate-dispersal-monolith.git\n   3ae6aad..8f1d89e  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/pitchfork",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "pitchfork",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/jdx/pitchfork.git"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/pj-fast",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "pj-fast",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/plugin-ecosystem",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "plugin-ecosystem",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/plugins",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "plugins",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/portable-cdp",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "portable-cdp",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/psync",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "psync",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/rawhide",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "rawhide",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/rawhide.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/rawhide.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/rename-roundup",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "rename-roundup",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/rename-roundup.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/rename-roundup.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually cau"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/repo-first-class",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "repo-first-class",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/roundup-site",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "roundup-site",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/rsync-mcp",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "rsync-mcp",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/runs",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "runs",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/rust-algo-web",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "rust-algo-web",
+  "action": "blocked-secret-scan",
+  "detail": "trufflehog findings: {\"SourceMetadata\":{\"Data\":{\"Filesystem\":{\"file\":\"/home/toxic/pens/control-plane/product/rust-algo-web/.git/objects/04/6ee6ce0deffabd97ad75c036de1d9932a9cae1\",\"line\":3}}},\"SourceID\":1,\"SourceType\":15,\"SourceName\":\"trufflehog - filesystem\",\"DetectorType\":1002,\"DetectorName\":\"Box\",\"DetectorDescription\":\"Box is a service offering various service for secure collaboration, content management, and workflow. Box token can be used to access and interact with this data.\",\"DecoderName\":\"PLAIN\",\"Verified\":f"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/rust-wrappers",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "rust-wrappers",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/rust-wrappers.git\n   9e6a42f..73efd03  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/serena",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "serena",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/oraios/serena"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/sg-bin",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "sg-bin",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/squawk",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "squawk",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/stable",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "stable",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/stable.git\n   449661a..0fb3c80  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/stamp",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "stamp",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/stamp.git\n   c0e8bd0..8a68441  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/stealthprint",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "stealthprint",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/majiayu000/stealthprint.git"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/super-board",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "super-board",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/EricTechPro/super-board.git"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/tau-extensions",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "tau-extensions",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/tau-extensions.git\n ! [rejected]          HEAD -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/toxicwind/tau-extensions.git'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/tok",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "tok",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/tok.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/tok.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another reposit"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/trading-post",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "trading-post",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/typo-kit",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "typo-kit",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/typo-kit.git\n   5aaaa8d..b3ea4ce  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/universal-keypool-bun",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "universal-keypool-bun",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/universal-keypool-gateway",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "universal-keypool-gateway",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/workmux",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "workmux",
+  "action": "push-failed",
+  "detail": "remote: warning: File docs/node_modules/@pagefind/linux-x64/bin/pagefind_extended is 56.08 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        \nremote: warning: File target/debug/incremental/workmux-1f0cr8bzmbhvn/s-hnfwjc20kh-0mwo6yy-14654e0ppnctwubbglj2k3cjt/query-cach"
+ },
+ {
+  "path": "/home/toxic/pens/control-plane/product/zircon",
+  "kind": "product",
+  "pen": "control-plane",
+  "name": "zircon",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/crypt",
+  "kind": "pen",
+  "pen": "crypt",
+  "name": "crypt",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/crypt/product/blackbird",
+  "kind": "product",
+  "pen": "crypt",
+  "name": "blackbird",
+  "action": "blocked-secret-scan",
+  "detail": "trufflehog findings: {\"SourceMetadata\":{\"Data\":{\"Filesystem\":{\"file\":\"/home/toxic/pens/crypt/product/blackbird/node_modules/.bun/bun-types@1.4.4/node_modules/bun-types/docs/guides/http/proxy.mdx\",\"line\":12}}},\"SourceID\":1,\"SourceType\":15,\"SourceName\":\"trufflehog - filesystem\",\"DetectorType\":17,\"DetectorName\":\"URI\",\"DetectorDescription\":\"This detector identifies URLs with embedded credentials, which can be used to access web resources without explicit user interaction.\",\"DecoderName\":\"PLAIN\",\"Verified\":false,\"Verific"
+ },
+ {
+  "path": "/home/toxic/pens/crypt/product/diverge-point",
+  "kind": "product",
+  "pen": "crypt",
+  "name": "diverge-point",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/crypt/product/hfharvest",
+  "kind": "product",
+  "pen": "crypt",
+  "name": "hfharvest",
+  "action": "blocked-secret-scan",
+  "detail": "trufflehog findings: {\"level\":\"info-0\",\"ts\":\"2026-12-11T19:10:43-07:00\",\"logger\":\"trufflehog\",\"msg\":\"running source\",\"source_name\":\"trufflehog - filesystem\",\"source_type\":\"SOURCE_TYPE_FILESYSTEM\",\"source_id\":1,\"job_id\":1,\"source_manager_worker_id\":\"kHc7q\",\"with_units\":true}\n{\"level\":\"info-0\",\"ts\":\"2026-12-11T19:10:43-07:00\",\"logger\":\"trufflehog\",\"msg\":\"finished scanning\",\"chunks\":140,\"bytes\":1306915,\"verified_secrets\":0,\"unverified_secrets\":0,\"scan_duration\":\"25.683907ms\",\"trufflehog_version\":\"3.100.1\",\"verification"
+ },
+ {
+  "path": "/home/toxic/pens/crypt/product/recon",
+  "kind": "product",
+  "pen": "crypt",
+  "name": "recon",
+  "action": "push-failed",
+  "detail": "error: RPC failed; HTTP 500 curl 22 The requested URL returned error: 500\nsend-pack: unexpected disconnect while reading sideband packet\nfatal: the remote end hung up unexpectedly\nEverything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/crypt/product/topology",
+  "kind": "product",
+  "pen": "crypt",
+  "name": "topology",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/crypt/product/wtf",
+  "kind": "product",
+  "pen": "crypt",
+  "name": "wtf",
+  "action": "blocked-token-in-remote",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/data",
+  "kind": "pen",
+  "pen": "data",
+  "name": "data",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/dedicated",
+  "kind": "pen",
+  "pen": "dedicated",
+  "name": "dedicated",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/dedicated/product/aesthetik",
+  "kind": "product",
+  "pen": "dedicated",
+  "name": "aesthetik",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/dedicated/product/arlockworks",
+  "kind": "product",
+  "pen": "dedicated",
+  "name": "arlockworks",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/dedicated/product/arlockworks-core",
+  "kind": "product",
+  "pen": "dedicated",
+  "name": "arlockworks-core",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/dedicated/product/dedicated-mcp",
+  "kind": "product",
+  "pen": "dedicated",
+  "name": "dedicated-mcp",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/dedicated-mcp.git\n   ef4522f..c82a18a  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/dedicated/product/dedicated-server-ops",
+  "kind": "product",
+  "pen": "dedicated",
+  "name": "dedicated-server-ops",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'tau/eidos-20261030T0309' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/dedi-ops/pull/new/tau/eidos-20261030T0309        \nremote: \nTo https://github.com/toxicwind/dedi-ops.git\n * [new branch]      HEAD -> tau/eidos-20261030T0309"
+ },
+ {
+  "path": "/home/toxic/pens/dedicated/product/doorbell",
+  "kind": "product",
+  "pen": "dedicated",
+  "name": "doorbell",
+  "action": "push-failed",
+  "detail": "remote: error: Trace: ff0a802e2f4b6c143a3cc08abf727a53a9713cf2ee4bd42fd0d7a0cab70a334a        \nremote: error: See https://gh.io/lfs for more information.        \nremote: error: File re-tools-waw_notes.tar.gz is 809.95 MB; this exceeds GitHub's file size limit of 100.00 MB        \nremote: error: GH00"
+ },
+ {
+  "path": "/home/toxic/pens/dedicated/product/dune-app",
+  "kind": "product",
+  "pen": "dedicated",
+  "name": "dune-app",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/dedicated/product/effusion-labs",
+  "kind": "product",
+  "pen": "dedicated",
+  "name": "effusion-labs",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: GitHub found 78 vulnerabilities on toxicwind/effusion-labs's default branch (5 critical, 41 high, 27 moderate, 5 low). To find out more, visit:        \nremote:      https://github.com/toxicwind/effusion-labs/security/dependabot        \nremote: \nTo https://github.com/toxicwind/effusi"
+ },
+ {
+  "path": "/home/toxic/pens/dedicated/product/effusion-labs-tickets",
+  "kind": "product",
+  "pen": "dedicated",
+  "name": "effusion-labs-tickets",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/effusion-labs-tickets.git\n   a30e40b..50faf41  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/dedicated/product/mimetite-web",
+  "kind": "product",
+  "pen": "dedicated",
+  "name": "mimetite-web",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/dedicated/product/swarm-kit",
+  "kind": "product",
+  "pen": "dedicated",
+  "name": "swarm-kit",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/demo",
+  "kind": "pen",
+  "pen": "demo",
+  "name": "demo",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/dev-projects",
+  "kind": "pen",
+  "pen": "dev-projects",
+  "name": "dev-projects",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/docs",
+  "kind": "pen",
+  "pen": "docs",
+  "name": "docs",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/emergent-pocs",
+  "kind": "pen",
+  "pen": "emergent-pocs",
+  "name": "emergent-pocs",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/estate",
+  "kind": "pen",
+  "pen": "estate",
+  "name": "estate",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/fathom",
+  "kind": "pen",
+  "pen": "fathom",
+  "name": "fathom",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/fathom/pull/new/main        \nremote: \nTo https://github.com/toxicwind/fathom.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/binprefs",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "binprefs",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/dubforge",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "dubforge",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/DUBFORGE/pull/new/main        \nremote: \nTo https://github.com/toxicwind/DUBFORGE.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/fathom-docs",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "fathom-docs",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/fathom"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/fathom-vj",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "fathom-vj",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/fathom"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/fingerprint-focus-mcp",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "fingerprint-focus-mcp",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/gzxml-decode",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "gzxml-decode",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/hatch-decode",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "hatch-decode",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/linux-serum-synth",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "linux-serum-synth",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/zznorthstar/linux-serum-synth.git"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/minimeters-bridge",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "minimeters-bridge",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/fathom"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/muse-web-bundle-decode",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "muse-web-bundle-decode",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/phantom-forge",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "phantom-forge",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/fathom"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/plumb",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "plumb",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/sonar",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "sonar",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/sonar.git\n   a662cd0..268e5e4  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/strudel-mcp",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "strudel-mcp",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/trench",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "trench",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/weed-extract",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "weed-extract",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/fathom/product/weed-extract-old",
+  "kind": "product",
+  "pen": "fathom",
+  "name": "weed-extract-old",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/fathom"
+ },
+ {
+  "path": "/home/toxic/pens/fleet-talk",
+  "kind": "pen",
+  "pen": "fleet-talk",
+  "name": "fleet-talk",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/flux",
+  "kind": "pen",
+  "pen": "flux",
+  "name": "flux",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/beast",
+  "kind": "product",
+  "pen": "flux",
+  "name": "beast",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/buildbuddy.git\n ! [rejected]            HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/buildbuddy.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused "
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/code-patterns",
+  "kind": "product",
+  "pen": "flux",
+  "name": "code-patterns",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/codeflux-rig",
+  "kind": "product",
+  "pen": "flux",
+  "name": "codeflux-rig",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/eternal-ui",
+  "kind": "product",
+  "pen": "flux",
+  "name": "eternal-ui",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/flicker",
+  "kind": "product",
+  "pen": "flux",
+  "name": "flicker",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/fluxling",
+  "kind": "product",
+  "pen": "flux",
+  "name": "fluxling",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/fluxling-rig",
+  "kind": "product",
+  "pen": "flux",
+  "name": "fluxling-rig",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/fluxling-transform",
+  "kind": "product",
+  "pen": "flux",
+  "name": "fluxling-transform",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/fluxling.local-wip",
+  "kind": "product",
+  "pen": "flux",
+  "name": "fluxling.local-wip",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/fluxling-local-wip.git\n ! [rejected]        HEAD -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/toxicwind/fluxling-local-wip.git'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpa"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/forkless",
+  "kind": "product",
+  "pen": "flux",
+  "name": "forkless",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/flux"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/hephaistos",
+  "kind": "product",
+  "pen": "flux",
+  "name": "hephaistos",
+  "action": "push-failed",
+  "detail": "\u001b[38;2;0;0;0m\u256d\u001b[38;2;6;6;6m\u2500\u001b[38;2;12;12;12m\u2500\u001b[38;2;17;17;17m\u2500\u001b[38;2;20;20;20m\u2500\u001b[38;2;24;24;24m\u2500\u001b[38;2;27;27;27m\u2500\u001b[38;2;31;31;31m\u2500\u001b[38;2;34;34;34m\u2500\u001b[38;2;38;38;38m\u2500\u001b[38;2;41;41;41m\u2500\u001b[38;2;45;45;45m\u2500\u001b[38;2;48;48;48m\u2500\u001b[38;2;52;52;52m\u2500\u001b[38;2;56;56;56m\u2500\u001b[38;2;56;56;56m\u2500\u001b[38;2;52;52;52m\u2500\u001b[38;2;48;48;48m\u2500"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/hf",
+  "kind": "product",
+  "pen": "flux",
+  "name": "hf",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/flux"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/kairos",
+  "kind": "product",
+  "pen": "flux",
+  "name": "kairos",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/kairos.git\n   cc6cd68..c932a12  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/pack-fix",
+  "kind": "product",
+  "pen": "flux",
+  "name": "pack-fix",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/pack-fix.git\n   22a648a..3cbd89b  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/soma",
+  "kind": "product",
+  "pen": "flux",
+  "name": "soma",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/flux"
+ },
+ {
+  "path": "/home/toxic/pens/flux/product/strudel-sampler-server-vite",
+  "kind": "product",
+  "pen": "flux",
+  "name": "strudel-sampler-server-vite",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/strudel-sampler-server-vite.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/strudel-sampler-server-vite.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have lo"
+ },
+ {
+  "path": "/home/toxic/pens/forge",
+  "kind": "pen",
+  "pen": "forge",
+  "name": "forge",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/forge/product/anvil",
+  "kind": "product",
+  "pen": "forge",
+  "name": "anvil",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/forge"
+ },
+ {
+  "path": "/home/toxic/pens/forge/product/codeflux-patchling",
+  "kind": "product",
+  "pen": "forge",
+  "name": "codeflux-patchling",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/forge"
+ },
+ {
+  "path": "/home/toxic/pens/forge/product/pens-fleet-site",
+  "kind": "product",
+  "pen": "forge",
+  "name": "pens-fleet-site",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/pens-fleet.git\n   d151532..6de90d5  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/forge/product/router",
+  "kind": "product",
+  "pen": "forge",
+  "name": "router",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/forge"
+ },
+ {
+  "path": "/home/toxic/pens/forge-raw",
+  "kind": "pen",
+  "pen": "forge-raw",
+  "name": "forge-raw",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/geode",
+  "kind": "pen",
+  "pen": "geode",
+  "name": "geode",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/absurd-ttst",
+  "kind": "product",
+  "pen": "geode",
+  "name": "absurd-ttst",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/adit",
+  "kind": "product",
+  "pen": "geode",
+  "name": "adit",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'master' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/adit/pull/new/master        \nremote: \nTo https://github.com/toxicwind/adit.git\n * [new branch]      HEAD -> master"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/agentic-completions",
+  "kind": "product",
+  "pen": "geode",
+  "name": "agentic-completions",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/agentic-completions/pull/new/main        \nremote: \nTo https://github.com/toxicwind/agentic-completions.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/audit-correlator",
+  "kind": "product",
+  "pen": "geode",
+  "name": "audit-correlator",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/audit-correlator/pull/new/main        \nremote: \nTo https://github.com/toxicwind/audit-correlator.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/auto1m",
+  "kind": "product",
+  "pen": "geode",
+  "name": "auto1m",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/campfire",
+  "kind": "product",
+  "pen": "geode",
+  "name": "campfire",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/campfire.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/campfire.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by anoth"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/cleavage",
+  "kind": "product",
+  "pen": "geode",
+  "name": "cleavage",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/cleavage.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/cleavage.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by anoth"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/coreelec-mcp",
+  "kind": "product",
+  "pen": "geode",
+  "name": "coreelec-mcp",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/dots-client",
+  "kind": "product",
+  "pen": "geode",
+  "name": "dots-client",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/embedding-oracle",
+  "kind": "product",
+  "pen": "geode",
+  "name": "embedding-oracle",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/bge-oracle.git\n   e620624..2a5cd94  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/faceter",
+  "kind": "product",
+  "pen": "geode",
+  "name": "faceter",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/faceter/pull/new/main        \nremote: \nTo https://github.com/toxicwind/faceter.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/fast-race",
+  "kind": "product",
+  "pen": "geode",
+  "name": "fast-race",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/fast-race.git\n   8775978..057ef74  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/forensia",
+  "kind": "product",
+  "pen": "geode",
+  "name": "forensia",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/identity-router",
+  "kind": "product",
+  "pen": "geode",
+  "name": "identity-router",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/image-oracle",
+  "kind": "product",
+  "pen": "geode",
+  "name": "image-oracle",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/geode"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/infusion",
+  "kind": "product",
+  "pen": "geode",
+  "name": "infusion",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/geode"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/injection-detector",
+  "kind": "product",
+  "pen": "geode",
+  "name": "injection-detector",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/injection-detector.git\n   6726a9c..2f11d65  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/ledger",
+  "kind": "product",
+  "pen": "geode",
+  "name": "ledger",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/ledger.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/ledger.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another r"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/ln",
+  "kind": "product",
+  "pen": "geode",
+  "name": "ln",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/Amery2010/imagine-server"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/malachite",
+  "kind": "product",
+  "pen": "geode",
+  "name": "malachite",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/malachite.git\n   c8c65a2..f419133  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/mimetite",
+  "kind": "product",
+  "pen": "geode",
+  "name": "mimetite",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/geode"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/mimetitesync",
+  "kind": "product",
+  "pen": "geode",
+  "name": "mimetitesync",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/ml-serve",
+  "kind": "product",
+  "pen": "geode",
+  "name": "ml-serve",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/ml-serve.git\n   a46e44f..a9d3576  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/multiformat-lsp",
+  "kind": "product",
+  "pen": "geode",
+  "name": "multiformat-lsp",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/nvidia-alive",
+  "kind": "product",
+  "pen": "geode",
+  "name": "nvidia-alive",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/nvidia-alive.git\n   6e1604c..e27456d  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/nvidia-kernel-guard",
+  "kind": "product",
+  "pen": "geode",
+  "name": "nvidia-kernel-guard",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/nvidia-kernel-guard.git\n   19e7218..993de1a  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/nvidia-nim-model-probe",
+  "kind": "product",
+  "pen": "geode",
+  "name": "nvidia-nim-model-probe",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/nvidia-nim-model-probe.git\n   163c8be..0bf5aeb  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/nvidia-starfleet-client",
+  "kind": "product",
+  "pen": "geode",
+  "name": "nvidia-starfleet-client",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/geode"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/onyx",
+  "kind": "product",
+  "pen": "geode",
+  "name": "onyx",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/onyx.git\n ! [rejected]        HEAD -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/toxicwind/onyx.git'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want to integrate"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/opal",
+  "kind": "product",
+  "pen": "geode",
+  "name": "opal",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/openrouter-probe",
+  "kind": "product",
+  "pen": "geode",
+  "name": "openrouter-probe",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/pcap-capture",
+  "kind": "product",
+  "pen": "geode",
+  "name": "pcap-capture",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/pcap-capture.git\n   91667e5..756703e  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/pens-completions",
+  "kind": "product",
+  "pen": "geode",
+  "name": "pens-completions",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/pens-completions/pull/new/main        \nremote: \nTo https://github.com/toxicwind/pens-completions.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/perthite",
+  "kind": "product",
+  "pen": "geode",
+  "name": "perthite",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/perthite.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/perthite.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by anoth"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/pi-skills",
+  "kind": "product",
+  "pen": "geode",
+  "name": "pi-skills",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/pseudobrookite",
+  "kind": "product",
+  "pen": "geode",
+  "name": "pseudobrookite",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/runs",
+  "kind": "product",
+  "pen": "geode",
+  "name": "runs",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/ryzen-sm86-hybrid",
+  "kind": "product",
+  "pen": "geode",
+  "name": "ryzen-sm86-hybrid",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/ryzen-sm86-hybrid.git\n   c576ac1..01bfc92  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/scintillator",
+  "kind": "product",
+  "pen": "geode",
+  "name": "scintillator",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/geode"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/selenite",
+  "kind": "product",
+  "pen": "geode",
+  "name": "selenite",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/sensorium",
+  "kind": "product",
+  "pen": "geode",
+  "name": "sensorium",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/sensorium.git\n   e064d24..d47f56d  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/skill-system",
+  "kind": "product",
+  "pen": "geode",
+  "name": "skill-system",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/spine",
+  "kind": "product",
+  "pen": "geode",
+  "name": "spine",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/spine.git\n   fb10f64..963f4c6  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/starfleet-tunnel",
+  "kind": "product",
+  "pen": "geode",
+  "name": "starfleet-tunnel",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/geode"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/stochos",
+  "kind": "product",
+  "pen": "geode",
+  "name": "stochos",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/trio",
+  "kind": "product",
+  "pen": "geode",
+  "name": "trio",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/windmill",
+  "kind": "product",
+  "pen": "geode",
+  "name": "windmill",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/windmill.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/windmill.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by anoth"
+ },
+ {
+  "path": "/home/toxic/pens/geode/product/zeolite",
+  "kind": "product",
+  "pen": "geode",
+  "name": "zeolite",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/geode"
+ },
+ {
+  "path": "/home/toxic/pens/git-backup-20261121-135141",
+  "kind": "pen",
+  "pen": "git-backup-20261121-135141",
+  "name": "git-backup-20261121-135141",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/grafana",
+  "kind": "pen",
+  "pen": "grafana",
+  "name": "grafana",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/guide",
+  "kind": "pen",
+  "pen": "guide",
+  "name": "guide",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hatch-kite-cli",
+  "kind": "pen",
+  "pen": "hatch-kite-cli",
+  "name": "hatch-kite-cli",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/hermes",
+  "kind": "pen",
+  "pen": "hermes",
+  "name": "hermes",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/arroyo",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "arroyo",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/botfather-lib",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "botfather-lib",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/bridge",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "bridge",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/bridge/pull/new/main        \nremote: \nTo https://github.com/toxicwind/bridge.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/devloop",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "devloop",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/compforge/devloop.git"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/dualspace-ast-bm25-hybrid",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "dualspace-ast-bm25-hybrid",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/dualspace-ast-bm25-hybrid.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/dualspace-ast-bm25-hybrid.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locall"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/ferret-den",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "ferret-den",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/fleet-lens",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "fleet-lens",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/hermes-agent",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "hermes-agent",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/NousResearch/hermes-agent.git"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/lasso",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "lasso",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/metaaivm-profile",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "metaaivm-profile",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/metaaivm-profile.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/metaaivm-profile.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/metaclaw-runtime",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "metaclaw-runtime",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/outsource",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "outsource",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/midagedev/outsource.git"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/pens-chat",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "pens-chat",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'reoa-37-squawk-fix' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/estate-chat/pull/new/reoa-37-squawk-fix        \nremote: \nTo https://github.com/toxicwind/estate-chat.git\n * [new branch]      HEAD -> reoa-37-squawk-fix"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/ralph-dashboard",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "ralph-dashboard",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/range",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "range",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/range.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/range.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another rep"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/ring",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "ring",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/LerianStudio/ring.git"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/skillforge",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "skillforge",
+  "action": "push-failed",
+  "detail": "remote: This repository was archived so it is read-only.\nfatal: unable to access 'https://github.com/toxicwind/skillforge.git/': The requested URL returned error: 403"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/spark-harvest",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "spark-harvest",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/spark-harvest.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/spark-harvest.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually cause"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/wezterm-agent-mcp",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "wezterm-agent-mcp",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/product/yote",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "yote",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/arroyo",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "arroyo",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/botfather-lib",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "botfather-lib",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/bridge",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "bridge",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/devloop",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "devloop",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/compforge/devloop.git"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/dualspace-ast-bm25-hybrid",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "dualspace-ast-bm25-hybrid",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/dualspace-ast-bm25-hybrid.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/dualspace-ast-bm25-hybrid.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locall"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/ferret-den",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "ferret-den",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/fleet-lens",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "fleet-lens",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/hermes-agent",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "hermes-agent",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/NousResearch/hermes-agent.git"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/lasso",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "lasso",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/metaaivm-profile",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "metaaivm-profile",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/metaaivm-profile.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/metaaivm-profile.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/metaclaw-runtime",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "metaclaw-runtime",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/outsource",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "outsource",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/midagedev/outsource.git"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/pens-chat",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "pens-chat",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/ralph-dashboard",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "ralph-dashboard",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/range",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "range",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/range.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/range.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another rep"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/ring",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "ring",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/LerianStudio/ring.git"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/skillforge",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "skillforge",
+  "action": "push-failed",
+  "detail": "remote: This repository was archived so it is read-only.\nfatal: unable to access 'https://github.com/toxicwind/skillforge.git/': The requested URL returned error: 403"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/spark-harvest",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "spark-harvest",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/spark-harvest.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/spark-harvest.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually cause"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/wezterm-agent-mcp",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "wezterm-agent-mcp",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/hermes/products/yote",
+  "kind": "product",
+  "pen": "hermes",
+  "name": "yote",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/kelpie",
+  "kind": "pen",
+  "pen": "kelpie",
+  "name": "kelpie",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/kelpie/pull/new/main        \nremote: \nTo https://github.com/toxicwind/kelpie.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/kelpie/product/coat",
+  "kind": "product",
+  "pen": "kelpie",
+  "name": "coat",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/coat.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/coat.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another repos"
+ },
+ {
+  "path": "/home/toxic/pens/kelpie/product/fetch",
+  "kind": "product",
+  "pen": "kelpie",
+  "name": "fetch",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/fetch.git\n   a602edc..256790d  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/kelpie/product/kennel",
+  "kind": "product",
+  "pen": "kelpie",
+  "name": "kennel",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/kennel.git\n   e9a9f0a..11dcbb8  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/kelpie/product/pens-ui",
+  "kind": "product",
+  "pen": "kelpie",
+  "name": "pens-ui",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/kelpie"
+ },
+ {
+  "path": "/home/toxic/pens/kelpie/product/waterbowl",
+  "kind": "product",
+  "pen": "kelpie",
+  "name": "waterbowl",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/waterbowl.git\n   771e6fb..4d01565  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/kelpie/product/whistle",
+  "kind": "product",
+  "pen": "kelpie",
+  "name": "whistle",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/kelpie/product/ww",
+  "kind": "product",
+  "pen": "kelpie",
+  "name": "ww",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/keys-vault",
+  "kind": "pen",
+  "pen": "keys-vault",
+  "name": "keys-vault",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/lastnight-audit-pocs",
+  "kind": "pen",
+  "pen": "lastnight-audit-pocs",
+  "name": "lastnight-audit-pocs",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/lg-full",
+  "kind": "pen",
+  "pen": "lg-full",
+  "name": "lg-full",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/llama",
+  "kind": "pen",
+  "pen": "llama",
+  "name": "llama",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/llama/product/beellama.cpp",
+  "kind": "product",
+  "pen": "llama",
+  "name": "beellama.cpp",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/Anbeeld/beellama.cpp.git"
+ },
+ {
+  "path": "/home/toxic/pens/llama/product/feedlot-llamacpp",
+  "kind": "product",
+  "pen": "llama",
+  "name": "feedlot-llamacpp",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/llama/product/godzilla-llama.cpp",
+  "kind": "product",
+  "pen": "llama",
+  "name": "godzilla-llama.cpp",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/godzilla-llama.cpp.git\n   37488b19a..e8c369ef1  HEAD -> godzilla"
+ },
+ {
+  "path": "/home/toxic/pens/llama/product/llama.cpp-b11059",
+  "kind": "product",
+  "pen": "llama",
+  "name": "llama.cpp-b11059",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/llama/product/sources",
+  "kind": "product",
+  "pen": "llama",
+  "name": "sources",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/llama/product/zed-llama-cpp",
+  "kind": "product",
+  "pen": "llama",
+  "name": "zed-llama-cpp",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/logs",
+  "kind": "pen",
+  "pen": "logs",
+  "name": "logs",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/mesh",
+  "kind": "pen",
+  "pen": "mesh",
+  "name": "mesh",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/mesh/pull/new/main        \nremote: \nTo https://github.com/toxicwind/mesh.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/mosaic",
+  "kind": "pen",
+  "pen": "mosaic",
+  "name": "mosaic",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/mosaic/pull/new/main        \nremote: \nTo https://github.com/toxicwind/mosaic.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/mosaic/product/daemon-page",
+  "kind": "product",
+  "pen": "mosaic",
+  "name": "daemon-page",
+  "action": "blocked-secret-scan",
+  "detail": "trufflehog findings: {\"level\":\"info-0\",\"ts\":\"2026-12-11T19:16:11-07:00\",\"logger\":\"trufflehog\",\"msg\":\"running source\",\"source_name\":\"trufflehog - filesystem\",\"source_type\":\"SOURCE_TYPE_FILESYSTEM\",\"source_id\":1,\"job_id\":1,\"source_manager_worker_id\":\"4X97C\",\"with_units\":true}\n{\"level\":\"info-0\",\"ts\":\"2026-12-11T19:16:11-07:00\",\"logger\":\"trufflehog\",\"msg\":\"finished scanning\",\"chunks\":56,\"bytes\":73435,\"verified_secrets\":0,\"unverified_secrets\":0,\"scan_duration\":\"7.777445ms\",\"trufflehog_version\":\"3.100.1\",\"verification_cac"
+ },
+ {
+  "path": "/home/toxic/pens/mosaic/product/license-page",
+  "kind": "product",
+  "pen": "mosaic",
+  "name": "license-page",
+  "action": "blocked-secret-scan",
+  "detail": "trufflehog findings: {\"level\":\"info-0\",\"ts\":\"2026-12-11T19:16:13-07:00\",\"logger\":\"trufflehog\",\"msg\":\"running source\",\"source_name\":\"trufflehog - filesystem\",\"source_type\":\"SOURCE_TYPE_FILESYSTEM\",\"source_id\":1,\"job_id\":1,\"source_manager_worker_id\":\"cVbBk\",\"with_units\":true}\n{\"level\":\"info-0\",\"ts\":\"2026-12-11T19:16:13-07:00\",\"logger\":\"trufflehog\",\"msg\":\"finished scanning\",\"chunks\":60,\"bytes\":93610,\"verified_secrets\":0,\"unverified_secrets\":0,\"scan_duration\":\"22.774793ms\",\"trufflehog_version\":\"3.100.1\",\"verification_ca"
+ },
+ {
+  "path": "/home/toxic/pens/mosaic/product/mosaic-mcp",
+  "kind": "product",
+  "pen": "mosaic",
+  "name": "mosaic-mcp",
+  "action": "blocked-secret-scan",
+  "detail": "trufflehog findings: {\"SourceMetadata\":{\"Data\":{\"Filesystem\":{\"file\":\"/home/toxic/pens/mosaic/product/mosaic-mcp/.git/objects/27/dc46db2b4ea1a6c3d1e01407fe0b552a27726c\",\"line\":406}}},\"SourceID\":1,\"SourceType\":15,\"SourceName\":\"trufflehog - filesystem\",\"DetectorType\":17,\"DetectorName\":\"URI\",\"DetectorDescription\":\"This detector identifies URLs with embedded credentials, which can be used to access web resources without explicit user interaction.\",\"DecoderName\":\"BASE64\",\"Verified\":false,\"VerificationFromCache\":false,\"Ra"
+ },
+ {
+  "path": "/home/toxic/pens/mount",
+  "kind": "pen",
+  "pen": "mount",
+  "name": "mount",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/netrace",
+  "kind": "pen",
+  "pen": "netrace",
+  "name": "netrace",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/netrace/pull/new/main        \nremote: \nTo https://github.com/toxicwind/netrace.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/netrace/product/blamescope",
+  "kind": "product",
+  "pen": "netrace",
+  "name": "blamescope",
+  "action": "blocked-secret-scan",
+  "detail": "trufflehog findings: {\"level\":\"info-0\",\"ts\":\"2026-12-11T19:16:29-07:00\",\"logger\":\"trufflehog\",\"msg\":\"running source\",\"source_name\":\"trufflehog - filesystem\",\"source_type\":\"SOURCE_TYPE_FILESYSTEM\",\"source_id\":1,\"job_id\":1,\"source_manager_worker_id\":\"NDtjJ\",\"with_units\":true}\n{\"level\":\"info-0\",\"ts\":\"2026-12-11T19:16:29-07:00\",\"logger\":\"trufflehog\",\"msg\":\"finished scanning\",\"chunks\":48,\"bytes\":64742,\"verified_secrets\":0,\"unverified_secrets\":0,\"scan_duration\":\"6.449168ms\",\"trufflehog_version\":\"3.100.1\",\"verification_cac"
+ },
+ {
+  "path": "/home/toxic/pens/netrace/product/netrace-cli",
+  "kind": "product",
+  "pen": "netrace",
+  "name": "netrace-cli",
+  "action": "blocked-secret-scan",
+  "detail": "trufflehog findings: {\"level\":\"info-0\",\"ts\":\"2026-12-11T19:16:30-07:00\",\"logger\":\"trufflehog\",\"msg\":\"running source\",\"source_name\":\"trufflehog - filesystem\",\"source_type\":\"SOURCE_TYPE_FILESYSTEM\",\"source_id\":1,\"job_id\":1,\"source_manager_worker_id\":\"Dex7i\",\"with_units\":true}\n{\"level\":\"info-0\",\"ts\":\"2026-12-11T19:16:30-07:00\",\"logger\":\"trufflehog\",\"msg\":\"finished scanning\",\"chunks\":50,\"bytes\":57859,\"verified_secrets\":0,\"unverified_secrets\":0,\"scan_duration\":\"5.73974ms\",\"trufflehog_version\":\"3.100.1\",\"verification_cach"
+ },
+ {
+  "path": "/home/toxic/pens/netrace/product/netrace-surface",
+  "kind": "product",
+  "pen": "netrace",
+  "name": "netrace-surface",
+  "action": "blocked-secret-scan",
+  "detail": "trufflehog findings: {\"level\":\"info-0\",\"ts\":\"2026-12-11T19:16:31-07:00\",\"logger\":\"trufflehog\",\"msg\":\"running source\",\"source_name\":\"trufflehog - filesystem\",\"source_type\":\"SOURCE_TYPE_FILESYSTEM\",\"source_id\":1,\"job_id\":1,\"source_manager_worker_id\":\"RgU2U\",\"with_units\":true}\n{\"level\":\"info-0\",\"ts\":\"2026-12-11T19:16:31-07:00\",\"logger\":\"trufflehog\",\"msg\":\"finished scanning\",\"chunks\":39,\"bytes\":50434,\"verified_secrets\":0,\"unverified_secrets\":0,\"scan_duration\":\"4.988653ms\",\"trufflehog_version\":\"3.100.1\",\"verification_cac"
+ },
+ {
+  "path": "/home/toxic/pens/nomenclator",
+  "kind": "pen",
+  "pen": "nomenclator",
+  "name": "nomenclator",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/olympus",
+  "kind": "pen",
+  "pen": "olympus",
+  "name": "olympus",
+  "action": "push-failed",
+  "detail": "remote: error: Trace: 58b7b1ef14b780d219f15fb271f2692bb18e144394cabe4c9aa6d044d2958160        \nremote: error: See https://gh.io/lfs for more information.        \nremote: error: File product/tau-lost-plural/.build-worktrees/monotau-port/packages/tau-cli/dist/tau-fix is 273.98 MB; this exceeds GitHub'"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/_scratch",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "_scratch",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/agon",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "agon",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/antilogos",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "antilogos",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/antilogos.git\n ! [rejected]        HEAD -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/toxicwind/antilogos.git'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want to"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/chronos-forge",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "chronos-forge",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/didymos",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "didymos",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/didymos.git\n   b5e879a..04c0677  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/ergane",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "ergane",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/haos",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "haos",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/olympus"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/kappa",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "kappa",
+  "action": "push-failed",
+  "detail": "kappa-guard: submodule kappa-cli pointer 2715b83b4c83de32502596119e369fdc764efdbc missing from local clone\nerror: failed to push some refs to 'https://github.com/toxicwind/kappa.git'"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/keryx",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "keryx",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/keryx.git\n   9111908..695a166  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/kilo",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "kilo",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/Kilo-Org/kilocode.git"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/kleio",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "kleio",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/klotho",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "klotho",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/olympus"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/kryptos",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "kryptos",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/kryptos.git\n ! [rejected]        HEAD -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/toxicwind/kryptos.git'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want to int"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/lambda",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "lambda",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/lg-full",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "lg-full",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/lg-wtf",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "lg-wtf",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/olympus"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/mneme",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "mneme",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/muse",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "muse",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/nvidia-swarm",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "nvidia-swarm",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/olympus"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/oh-my-pi",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "oh-my-pi",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/can1357/oh-my-pi.git"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/opentui",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "opentui",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/opsis",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "opsis",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/opsis.git\n   6b39716..9a26059  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/pens-tui",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "pens-tui",
+  "action": "blocked-secret-scan",
+  "detail": "trufflehog findings: {\"level\":\"info-0\",\"ts\":\"2026-12-11T19:17:41-07:00\",\"logger\":\"trufflehog\",\"msg\":\"running source\",\"source_name\":\"trufflehog - filesystem\",\"source_type\":\"SOURCE_TYPE_FILESYSTEM\",\"source_id\":1,\"job_id\":1,\"source_manager_worker_id\":\"4vhMi\",\"with_units\":true}\n{\"level\":\"info-0\",\"ts\":\"2026-12-11T19:17:42-07:00\",\"logger\":\"trufflehog\",\"msg\":\"finished scanning\",\"chunks\":12079,\"bytes\":121534231,\"verified_secrets\":0,\"unverified_secrets\":0,\"scan_duration\":\"596.984467ms\",\"trufflehog_version\":\"3.100.1\",\"verific"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/primitives",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "primitives",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/olympus"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/propylon",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "propylon",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/olympus"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/reflex",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "reflex",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/olympus"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/rig-citizen",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "rig-citizen",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/sigma",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "sigma",
+  "action": "push-failed",
+  "detail": "remote: Not Found\nfatal: repository 'https://github.com/toxicwind/home/toxic/ranch-corrupt-salvage-20260930/sigma-full.bundle.git/' not found"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/synkrasis",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "synkrasis",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/olympus"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/tarachos",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "tarachos",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/tau",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "tau",
+  "action": "skip-thirdparty-remote",
+  "detail": "pens:/home/toxic/tau-brush-restore"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/tau-lost-plural",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "tau-lost-plural",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/olympus"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/tau-marketplace",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "tau-marketplace",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/olympus"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/ts-blank-space",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "ts-blank-space",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/bloomberg/ts-blank-space"
+ },
+ {
+  "path": "/home/toxic/pens/olympus/product/typescript-go",
+  "kind": "product",
+  "pen": "olympus",
+  "name": "typescript-go",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/microsoft/typescript-go"
+ },
+ {
+  "path": "/home/toxic/pens/pen-holder",
+  "kind": "pen",
+  "pen": "pen-holder",
+  "name": "pen-holder",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/personas",
+  "kind": "pen",
+  "pen": "personas",
+  "name": "personas",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/poc",
+  "kind": "pen",
+  "pen": "poc",
+  "name": "poc",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/product",
+  "kind": "pen",
+  "pen": "product",
+  "name": "product",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/ranch",
+  "kind": "pen",
+  "pen": "ranch",
+  "name": "ranch",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/ranch.git\n   275f1d62a..ce9f8a825  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/ranch/product/.jj",
+  "kind": "product",
+  "pen": "ranch",
+  "name": ".jj",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/ranch/products/godzilla-llama.cpp",
+  "kind": "product",
+  "pen": "ranch",
+  "name": "godzilla-llama.cpp",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/ranch"
+ },
+ {
+  "path": "/home/toxic/pens/rig",
+  "kind": "pen",
+  "pen": "rig",
+  "name": "rig",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/rig.git\n ! [rejected]        HEAD -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/toxicwind/rig.git'\nhint: Updates were rejected because a pushed branch tip is behind its remote\nhint: counterpart. If you want to integrate the remote c"
+ },
+ {
+  "path": "/home/toxic/pens/runs",
+  "kind": "pen",
+  "pen": "runs",
+  "name": "runs",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/session_dataframes",
+  "kind": "pen",
+  "pen": "session_dataframes",
+  "name": "session_dataframes",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/snapshots",
+  "kind": "pen",
+  "pen": "snapshots",
+  "name": "snapshots",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/ssot",
+  "kind": "pen",
+  "pen": "ssot",
+  "name": "ssot",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/storage",
+  "kind": "pen",
+  "pen": "storage",
+  "name": "storage",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips",
+  "kind": "pen",
+  "pen": "strawberrychips",
+  "name": "strawberrychips",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/apps",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "apps",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/chip-breaker",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "chip-breaker",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/devices",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "devices",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/gibbon-bun",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "gibbon-bun",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/helpers",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "helpers",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/imugi",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "imugi",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/lg",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "lg",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/m3u-toolkit",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "m3u-toolkit",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/m3u-toolkit.git\n   161dfd8..9dcb034  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/mcp",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "mcp",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/nvidia-starfleet-client",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "nvidia-starfleet-client",
+  "action": "blocked-secret-scan",
+  "detail": "trufflehog findings: {\"SourceMetadata\":{\"Data\":{\"Filesystem\":{\"file\":\"/home/toxic/pens/strawberrychips/product/nvidia-starfleet-client/.venv/lib/python3.15/site-packages/httpx/_urls.py\",\"line\":338}}},\"SourceID\":1,\"SourceType\":15,\"SourceName\":\"trufflehog - filesystem\",\"DetectorType\":17,\"DetectorName\":\"URI\",\"DetectorDescription\":\"This detector identifies URLs with embedded credentials, which can be used to access web resources without explicit user interaction.\",\"DecoderName\":\"PLAIN\",\"Verified\":false,\"VerificationFrom"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/osint-emergent",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "osint-emergent",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/phone",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "phone",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/provider",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "provider",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/services",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "services",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/vj",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "vj",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/strawberrychips/product/yeouiju",
+  "kind": "product",
+  "pen": "strawberrychips",
+  "name": "yeouiju",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens/strawberrychips"
+ },
+ {
+  "path": "/home/toxic/pens/synkrasis",
+  "kind": "pen",
+  "pen": "synkrasis",
+  "name": "synkrasis",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/synkrasis/product/tok",
+  "kind": "product",
+  "pen": "synkrasis",
+  "name": "tok",
+  "action": "push-failed",
+  "detail": "To https://github.com/toxicwind/tok.git\n ! [rejected]        HEAD -> main (fetch first)\nerror: failed to push some refs to 'https://github.com/toxicwind/tok.git'\nhint: Updates were rejected because the remote contains work that you do not\nhint: have locally. This is usually caused by another reposit"
+ },
+ {
+  "path": "/home/toxic/pens/tau-build",
+  "kind": "pen",
+  "pen": "tau-build",
+  "name": "tau-build",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/tmp",
+  "kind": "pen",
+  "pen": "tmp",
+  "name": "tmp",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/toolkit",
+  "kind": "pen",
+  "pen": "toolkit",
+  "name": "toolkit",
+  "action": "pushed-head",
+  "detail": "remote: \nremote: Create a pull request for 'main' on GitHub by visiting:        \nremote:      https://github.com/toxicwind/toolkit/pull/new/main        \nremote: \nTo https://github.com/toxicwind/toolkit.git\n * [new branch]      HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/toolkit/product/docs-mcp",
+  "kind": "product",
+  "pen": "toolkit",
+  "name": "docs-mcp",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/docs-mcp.git\n   d764635..6787dd9  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/v1",
+  "kind": "pen",
+  "pen": "v1",
+  "name": "v1",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/var",
+  "kind": "pen",
+  "pen": "var",
+  "name": "var",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/vendor",
+  "kind": "pen",
+  "pen": "vendor",
+  "name": "vendor",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/weed-extract",
+  "kind": "pen",
+  "pen": "weed-extract",
+  "name": "weed-extract",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/weed_extract",
+  "kind": "pen",
+  "pen": "weed_extract",
+  "name": "weed_extract",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/wezterm",
+  "kind": "pen",
+  "pen": "wezterm",
+  "name": "wezterm",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/wip",
+  "kind": "pen",
+  "pen": "wip",
+  "name": "wip",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/wip/product/.agent-orchestration",
+  "kind": "product",
+  "pen": "wip",
+  "name": ".agent-orchestration",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/wip/product/.cache",
+  "kind": "product",
+  "pen": "wip",
+  "name": ".cache",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/wip/product/.delendai",
+  "kind": "product",
+  "pen": "wip",
+  "name": ".delendai",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/wip/product/.ffs",
+  "kind": "product",
+  "pen": "wip",
+  "name": ".ffs",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/wip/product/.omp",
+  "kind": "product",
+  "pen": "wip",
+  "name": ".omp",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/wip/product/.ruff_cache",
+  "kind": "product",
+  "pen": "wip",
+  "name": ".ruff_cache",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/wip/product/.smithers",
+  "kind": "product",
+  "pen": "wip",
+  "name": ".smithers",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/wip/product/.super-ralph",
+  "kind": "product",
+  "pen": "wip",
+  "name": ".super-ralph",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/wip/product/config",
+  "kind": "product",
+  "pen": "wip",
+  "name": "config",
+  "action": "skip-junk",
+  "detail": ""
+ },
+ {
+  "path": "/home/toxic/pens/product/agents",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "agents",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/product/agents-md-wtf",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "agents-md-wtf",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/product/kelpie",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "kelpie",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/product/mcp-proxy-ts",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "mcp-proxy-ts",
+  "action": "skip-thirdparty-remote",
+  "detail": "https://github.com/punkpeye/mcp-proxy.git"
+ },
+ {
+  "path": "/home/toxic/pens/product/nvidia-swarm",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "nvidia-swarm",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/product/pens",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "pens",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/product/pens-brain",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "pens-brain",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/product/pens-dispersal",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "pens-dispersal",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/sovereign-dispersal.git\n   f5d88d3..7ba6afe  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/product/pens-hatch-toolkit",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "pens-hatch-toolkit",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/sovereign-hatch-toolkit.git\n   bc43f70..a493a0d  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/product/pens-kappa-plugin",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "pens-kappa-plugin",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/estate-kappa-plugin.git\n   fa06a58..5f7dd90  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/product/pens-monitor",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "pens-monitor",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/estate-monitor.git\n   0a4faa5..6cfb780  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/product/pens-orphans",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "pens-orphans",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/product/pens-skills",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "pens-skills",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/sovereign-skills.git\n   f92febf..411dc73  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/product/pens-theme",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "pens-theme",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/product/pens-whoa-breakthrough",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "pens-whoa-breakthrough",
+  "action": "pushed-head",
+  "detail": "To https://github.com/toxicwind/estate-whoa-breakthrough.git\n   7f61834..2b1dc09  HEAD -> main"
+ },
+ {
+  "path": "/home/toxic/pens/product/pens-windows-shim",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "pens-windows-shim",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/product/qdrant",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "qdrant",
+  "action": "covered-by-ancestor",
+  "detail": "/home/toxic/pens"
+ },
+ {
+  "path": "/home/toxic/pens/product/revive",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "revive",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ },
+ {
+  "path": "/home/toxic/pens/product/whole",
+  "kind": "product",
+  "pen": "(root)",
+  "name": "whole",
+  "action": "pushed-head",
+  "detail": "Everything up-to-date"
+ }
+]
